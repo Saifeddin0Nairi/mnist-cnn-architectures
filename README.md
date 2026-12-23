@@ -1,6 +1,6 @@
 # Four ways to read a handwritten digit
 
-I built four networks in the style of well-known designs and trained them on the same 60,000 digits. The best one misreads 41 of 10,000. The simplest one misreads 67 and trains almost five times faster.
+I built four networks in the style of well-known designs and trained them on the same handwritten digits. The best one misreads 41 of 10,000. The simplest one misreads 67 and trains almost five times faster.
 
 By Saif Eddin Nairi, final-year cybersecurity engineering student at EPI Sousse. A lab from my deep learning course, 2025/2026.
 
